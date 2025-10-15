@@ -1,0 +1,17 @@
+syntax = "proto3";
+package highloaded.knock;
+option java_multiple_files = true;
+option java_package = "highloaded.knock";
+option java_outer_classname = "KnockProto";
+
+service Door {
+  rpc Knock(KnockRequest) returns (KnockReply);
+}
+
+message KnockRequest {
+  string text = 1;
+}
+
+message KnockReply {
+  string text = 1;
+}
